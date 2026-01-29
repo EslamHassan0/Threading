@@ -1,0 +1,14 @@
+E:\المذاكره\Threading\CAProcessAndThread\bin\Debug\net9.0\CAProcessAndThread.exe
+E:\المذاكره\Threading\CAProcessAndThread\bin\Debug\net9.0\CAProcessAndThread.deps.json
+E:\المذاكره\Threading\CAProcessAndThread\bin\Debug\net9.0\CAProcessAndThread.runtimeconfig.json
+E:\المذاكره\Threading\CAProcessAndThread\bin\Debug\net9.0\CAProcessAndThread.dll
+E:\المذاكره\Threading\CAProcessAndThread\bin\Debug\net9.0\CAProcessAndThread.pdb
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.GeneratedMSBuildEditorConfig.editorconfig
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.AssemblyInfoInputs.cache
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.AssemblyInfo.cs
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.csproj.CoreCompileInputs.cache
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.dll
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\refint\CAProcessAndThread.dll
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.pdb
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\CAProcessAndThread.genruntimeconfig.cache
+E:\المذاكره\Threading\CAProcessAndThread\obj\Debug\net9.0\ref\CAProcessAndThread.dll

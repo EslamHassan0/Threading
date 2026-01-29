@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB434C25-576C-408F-B876-D84D88145622}|CAThreadPool\\CAThreadPool.csproj|e:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\threading\\cathreadpool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB434C25-576C-408F-B876-D84D88145622}|CAThreadPool\\CAThreadPool.csproj|solutionrelative:cathreadpool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}|CADeadLock\\CADeadLock.csproj|e:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\threading\\cadeadlock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}|CADeadLock\\CADeadLock.csproj|solutionrelative:cadeadlock\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ACC43D0-A868-4628-95E8-0C6E86BCC214}|CARaceCondition\\CARaceCondition.csproj|e:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\threading\\caracecondition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ACC43D0-A868-4628-95E8-0C6E86BCC214}|CARaceCondition\\CARaceCondition.csproj|solutionrelative:caracecondition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}|CAMultithreading\\CAMultithreading.csproj|e:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\threading\\camultithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}|CAMultithreading\\CAMultithreading.csproj|solutionrelative:camultithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9018314-58DC-40A8-A719-ED28FAD543ED}|CASequential\\CASequential.csproj|e:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\threading\\casequential\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9018314-58DC-40A8-A719-ED28FAD543ED}|CASequential\\CASequential.csproj|solutionrelative:casequential\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}|CAProcessAndThread\\CAProcessAndThread.csproj|e:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\threading\\caprocessandthread\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}|CAProcessAndThread\\CAProcessAndThread.csproj|solutionrelative:caprocessandthread\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CAThreadPool\\Program.cs",
+              "RelativeDocumentMoniker": "CAThreadPool\\Program.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CAThreadPool\\Program.cs",
+              "RelativeToolTip": "CAThreadPool\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:58:14.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CADeadLock\\Program.cs",
+              "RelativeDocumentMoniker": "CADeadLock\\Program.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CADeadLock\\Program.cs",
+              "RelativeToolTip": "CADeadLock\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:45:00.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CARaceCondition\\Program.cs",
+              "RelativeDocumentMoniker": "CARaceCondition\\Program.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CARaceCondition\\Program.cs",
+              "RelativeToolTip": "CARaceCondition\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:36:36.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CAMultithreading\\Program.cs",
+              "RelativeDocumentMoniker": "CAMultithreading\\Program.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CAMultithreading\\Program.cs",
+              "RelativeToolTip": "CAMultithreading\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:25:26.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CASequential\\Program.cs",
+              "RelativeDocumentMoniker": "CASequential\\Program.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CASequential\\Program.cs",
+              "RelativeToolTip": "CASequential\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T21:30:57.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CAProcessAndThread\\Program.cs",
+              "RelativeDocumentMoniker": "CAProcessAndThread\\Program.cs",
+              "ToolTip": "E:\\\u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0647\\Threading\\CAProcessAndThread\\Program.cs",
+              "RelativeToolTip": "CAProcessAndThread\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T21:12:04.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

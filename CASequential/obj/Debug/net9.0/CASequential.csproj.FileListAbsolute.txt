@@ -1,0 +1,14 @@
+E:\المذاكره\Threading\CASequential\bin\Debug\net9.0\CASequential.exe
+E:\المذاكره\Threading\CASequential\bin\Debug\net9.0\CASequential.deps.json
+E:\المذاكره\Threading\CASequential\bin\Debug\net9.0\CASequential.runtimeconfig.json
+E:\المذاكره\Threading\CASequential\bin\Debug\net9.0\CASequential.dll
+E:\المذاكره\Threading\CASequential\bin\Debug\net9.0\CASequential.pdb
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.GeneratedMSBuildEditorConfig.editorconfig
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.AssemblyInfoInputs.cache
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.AssemblyInfo.cs
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.csproj.CoreCompileInputs.cache
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.dll
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\refint\CASequential.dll
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.pdb
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\CASequential.genruntimeconfig.cache
+E:\المذاكره\Threading\CASequential\obj\Debug\net9.0\ref\CASequential.dll

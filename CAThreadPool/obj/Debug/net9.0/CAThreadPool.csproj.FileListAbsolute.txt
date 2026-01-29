@@ -1,0 +1,14 @@
+E:\المذاكره\Threading\CAThreadPool\bin\Debug\net9.0\CAThreadPool.exe
+E:\المذاكره\Threading\CAThreadPool\bin\Debug\net9.0\CAThreadPool.deps.json
+E:\المذاكره\Threading\CAThreadPool\bin\Debug\net9.0\CAThreadPool.runtimeconfig.json
+E:\المذاكره\Threading\CAThreadPool\bin\Debug\net9.0\CAThreadPool.dll
+E:\المذاكره\Threading\CAThreadPool\bin\Debug\net9.0\CAThreadPool.pdb
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.GeneratedMSBuildEditorConfig.editorconfig
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.AssemblyInfoInputs.cache
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.AssemblyInfo.cs
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.csproj.CoreCompileInputs.cache
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.dll
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\refint\CAThreadPool.dll
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.pdb
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\CAThreadPool.genruntimeconfig.cache
+E:\المذاكره\Threading\CAThreadPool\obj\Debug\net9.0\ref\CAThreadPool.dll

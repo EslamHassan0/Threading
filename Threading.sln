@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CAProcessAndThread", "CAProcessAndThread\CAProcessAndThread.csproj", "{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CASequential", "CASequential\CASequential.csproj", "{A9018314-58DC-40A8-A719-ED28FAD543ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CAMultithreading", "CAMultithreading\CAMultithreading.csproj", "{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CARaceCondition", "CARaceCondition\CARaceCondition.csproj", "{2ACC43D0-A868-4628-95E8-0C6E86BCC214}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CADeadLock", "CADeadLock\CADeadLock.csproj", "{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CAThreadPool", "CAThreadPool\CAThreadPool.csproj", "{AB434C25-576C-408F-B876-D84D88145622}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD87BEA1-2094-4DA7-9F42-3BB1C4E659FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9018314-58DC-40A8-A719-ED28FAD543ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9018314-58DC-40A8-A719-ED28FAD543ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9018314-58DC-40A8-A719-ED28FAD543ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9018314-58DC-40A8-A719-ED28FAD543ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C65E6BA-496D-4B16-BBFC-7F243BA3C49E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2ACC43D0-A868-4628-95E8-0C6E86BCC214}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ACC43D0-A868-4628-95E8-0C6E86BCC214}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ACC43D0-A868-4628-95E8-0C6E86BCC214}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ACC43D0-A868-4628-95E8-0C6E86BCC214}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FAC8454-2E5B-4036-AD85-A7E28FCAFC1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB434C25-576C-408F-B876-D84D88145622}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB434C25-576C-408F-B876-D84D88145622}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB434C25-576C-408F-B876-D84D88145622}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB434C25-576C-408F-B876-D84D88145622}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2BE671C-8F98-4C95-8785-A3FBD586D316}
+	EndGlobalSection
+EndGlobal

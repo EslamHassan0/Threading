@@ -1,0 +1,14 @@
+E:\المذاكره\Threading\CARaceCondition\bin\Debug\net9.0\CARaceCondition.exe
+E:\المذاكره\Threading\CARaceCondition\bin\Debug\net9.0\CARaceCondition.deps.json
+E:\المذاكره\Threading\CARaceCondition\bin\Debug\net9.0\CARaceCondition.runtimeconfig.json
+E:\المذاكره\Threading\CARaceCondition\bin\Debug\net9.0\CARaceCondition.dll
+E:\المذاكره\Threading\CARaceCondition\bin\Debug\net9.0\CARaceCondition.pdb
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.GeneratedMSBuildEditorConfig.editorconfig
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.AssemblyInfoInputs.cache
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.AssemblyInfo.cs
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.csproj.CoreCompileInputs.cache
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.dll
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\refint\CARaceCondition.dll
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.pdb
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\CARaceCondition.genruntimeconfig.cache
+E:\المذاكره\Threading\CARaceCondition\obj\Debug\net9.0\ref\CARaceCondition.dll

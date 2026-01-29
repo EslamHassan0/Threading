@@ -1,0 +1,14 @@
+E:\المذاكره\Threading\CAMultithreading\bin\Debug\net9.0\CAMultithreading.exe
+E:\المذاكره\Threading\CAMultithreading\bin\Debug\net9.0\CAMultithreading.deps.json
+E:\المذاكره\Threading\CAMultithreading\bin\Debug\net9.0\CAMultithreading.runtimeconfig.json
+E:\المذاكره\Threading\CAMultithreading\bin\Debug\net9.0\CAMultithreading.dll
+E:\المذاكره\Threading\CAMultithreading\bin\Debug\net9.0\CAMultithreading.pdb
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.GeneratedMSBuildEditorConfig.editorconfig
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.AssemblyInfoInputs.cache
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.AssemblyInfo.cs
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.csproj.CoreCompileInputs.cache
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.dll
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\refint\CAMultithreading.dll
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.pdb
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\CAMultithreading.genruntimeconfig.cache
+E:\المذاكره\Threading\CAMultithreading\obj\Debug\net9.0\ref\CAMultithreading.dll

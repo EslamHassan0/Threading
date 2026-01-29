@@ -1,0 +1,14 @@
+E:\المذاكره\Threading\CADeadLock\bin\Debug\net9.0\CADeadLock.exe
+E:\المذاكره\Threading\CADeadLock\bin\Debug\net9.0\CADeadLock.deps.json
+E:\المذاكره\Threading\CADeadLock\bin\Debug\net9.0\CADeadLock.runtimeconfig.json
+E:\المذاكره\Threading\CADeadLock\bin\Debug\net9.0\CADeadLock.dll
+E:\المذاكره\Threading\CADeadLock\bin\Debug\net9.0\CADeadLock.pdb
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.GeneratedMSBuildEditorConfig.editorconfig
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.AssemblyInfoInputs.cache
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.AssemblyInfo.cs
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.csproj.CoreCompileInputs.cache
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.dll
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\refint\CADeadLock.dll
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.pdb
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\CADeadLock.genruntimeconfig.cache
+E:\المذاكره\Threading\CADeadLock\obj\Debug\net9.0\ref\CADeadLock.dll

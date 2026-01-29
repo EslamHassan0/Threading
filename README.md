@@ -1,2 +1,3 @@
- Thrading
- <1> A comprehensive project covering some solutions and problems related to threading in C#.  <h1/>
+# Threading
+
+A comprehensive project that explores common problems and practical solutions related to threading in C#.
